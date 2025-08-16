@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme{
+    --breakpoint-sm:35rem;
+    --default-font-family: "Nunito Sans", sans-serif;
+    --color-darkModeElements: hsl(209, 23%, 22%);
+    --color-darkModeBackground: hsl(207, 26%, 17%);
+    --color-lightModeText: hsl(200, 15%, 8%);
+    --color-lightModeInput: hsl(0, 0%, 50%);
+    --color-lightModeBackground: hsl(0, 0%, 99%);
+    --color-darkModeText: hsl(0, 100%, 100%);
+    --color-lightModeElements: hsl(0, 100%, 100%);
+}
+
+.light-mode .element,.light-mode .inputBox{
+    filter:drop-shadow(0.1rem 0.1rem 0.3rem var(--color-lightModeInput));
+}
